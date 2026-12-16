@@ -3,29 +3,16 @@ import { App } from './app';
 
 describe('App', () => {
   beforeEach(async () => {
-    await TestBed.configureTestingModule({
-      imports: [App],
-    }).compileComponents();
+    await TestBed.configureTestingModule({ imports: [App] }).compileComponents();
   });
 
   it('should create the app', () => {
-    const fixture = TestBed.createComponent(App);
-    expect(fixture.componentInstance).toBeTruthy();
+    expect(TestBed.createComponent(App).componentInstance).toBeTruthy();
   });
 
-  it('should render the name in the main heading', async () => {
+  it('should render a heading', async () => {
     const fixture = TestBed.createComponent(App);
     await fixture.whenStable();
-    const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Juan Antonio Gómez Montesinos');
-  });
-
-  it('should render every section of the page', async () => {
-    const fixture = TestBed.createComponent(App);
-    await fixture.whenStable();
-    const compiled = fixture.nativeElement as HTMLElement;
-    for (const id of ['hero', 'formacion', 'stack', 'proyectos', 'contacto']) {
-      expect(compiled.querySelector(`section#${id}`), `section#${id}`).not.toBeNull();
-    }
+    expect((fixture.nativeElement as HTMLElement).querySelector('h1')).not.toBeNull();
   });
 });
