@@ -1,0 +1,18 @@
+<div class="card bg-base-100 shadow-md">
+  <figure class="pt-4 px-4">
+    <img class="aspect-square object-cover w-full rounded-xl" [src]="project().image" [alt]="project().imageAlt" />
+  </figure>
+  <div class="card-body">
+    <h3 class="card-title">{{ project().title }}</h3>
+    <p>{{ project().summary }}</p>
+    <div class="flex flex-wrap gap-2">
+      @for (tech of project().tech; track tech) {
+        <span class="badge badge-primary badge-outline">{{ tech }}</span>
+      }
+    </div>
+    <div class="card-actions justify-end mt-2">
+      <a [href]="project().demoUrl" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver Demo</a>
+      <a [href]="project().repoUrl" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Código GitHub</a>
+    </div>
+  </div>
+</div>

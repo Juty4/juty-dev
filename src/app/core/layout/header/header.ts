@@ -1,9 +1,11 @@
 import { Component } from '@angular/core';
+import { NAV_LINKS } from '../../../data/nav-links';
 
 @Component({
-  imports: [],
   selector: 'app-header',
-  styleUrl: './header.css',
   templateUrl: './header.html',
+  styleUrl: './header.css',
 })
-export class Header {}
+export class Header {
+  protected readonly links = NAV_LINKS;
+}

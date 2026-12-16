@@ -1,0 +1,19 @@
+<section id="stack" class="py-16 bg-base-200">
+  <div class="container mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-10">Stack técnico</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      @for (group of groups; track group.title) {
+        <div class="card bg-base-100 shadow-md">
+          <div class="card-body">
+            <h3 class="card-title">{{ group.title }}</h3>
+            <div class="flex flex-wrap gap-2 mt-2">
+              @for (item of group.items; track item) {
+                <span class="badge badge-outline">{{ item }}</span>
+              }
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
