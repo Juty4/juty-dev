@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { NavBar } from './nav-bar/nav-bar';
 import { RouterOutlet } from '@angular/router';
-import { HeroSection } from './hero-section/hero-section';
+import { HeroSection } from './sections/hero-section/hero-section';
 
 @Component({
   selector: 'app-root',
