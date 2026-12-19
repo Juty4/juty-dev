@@ -1,6 +1,8 @@
-   {
-     "home": {
-       "title": "Welcome to my website,now is under construction 🔨⚠️"
-     }
-   }
-   
+{
+  "home": {
+    "title": "Welcome to my website,now is under construction 🔨⚠️"
+  },
+  "footer": {
+    "license": "Licensed under"
+  }
+}

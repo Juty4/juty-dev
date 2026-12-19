@@ -1,6 +1,8 @@
-   {
-     "home": {
-       "title": "Bienvenido a mi web, esta bajo contrucción 🔨⚠️"
-     }
-   }
-   
+{
+  "home": {
+    "title": "Bienvenido a mi web, esta bajo contrucción 🔨⚠️"
+  },
+  "footer": {
+    "license": "Licenciado bajo"
+  }
+}
