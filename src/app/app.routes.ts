@@ -4,7 +4,8 @@ import { HomeSection } from './sections/home-section/home-section';
 
 export const routes: Routes = [
     {path: "",component: HomeSection,pathMatch: "full"},
-    {path: "home",component: HeroSection},
+    {path: "home",component: HomeSection},
+    {path: "hero",component: HeroSection},
     {path: "**",redirectTo: "home",pathMatch: "full"}
 
 
